@@ -32,6 +32,7 @@
   --r-SAR: #b28dff;
   --r-UR: #ffc82e;
   --r-ACE: #8f7bff;
+  --r-BWR: #ffc82e;
   --r-N: #6b7688;
   --radius: 16px;
   --shadow: 0 10px 30px rgba(0, 0, 0, .45);
@@ -347,7 +348,7 @@ select option { background: var(--pop); color: var(--txt); }
 .gcard[data-rarity="HR"] .gcard-inner::after, .gcard[data-rarity="RRR"] .gcard-inner::after,
 .gcard[data-rarity="SSR"] .gcard-inner::after, .gcard[data-rarity="CHR"] .gcard-inner::after,
 .gcard[data-rarity="CSR"] .gcard-inner::after, .gcard[data-rarity="FUR"] .gcard-inner::after,
-.gcard[data-rarity="RGB"] .gcard-inner::after {
+.gcard[data-rarity="RGB"] .gcard-inner::after, .gcard[data-rarity="BWR"] .gcard-inner::after {
   content: ""; position: absolute; inset: 0; border-radius: 12px; pointer-events: none;
   box-shadow: 0 0 30px 8px var(--glow), 0 0 70px 26px var(--glow);
   transform: translateZ(.4px);
@@ -371,6 +372,7 @@ select option { background: var(--pop); color: var(--txt); }
 .gcard[data-rarity="CSR"] { --glow: rgba(177,151,252,.85); }
 .gcard[data-rarity="FUR"] { --glow: rgba(255,95,158,.95); }
 .gcard[data-rarity="RGB"] { --glow: rgba(224,195,252,.95); }
+.gcard[data-rarity="BWR"] { --glow: rgba(255,200,46,.95); }
 
 .rarity-burst {
   position: absolute; left: 50%; top: 50%; width: 10px; height: 10px; border-radius: 50%;

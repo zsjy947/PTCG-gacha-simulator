@@ -320,7 +320,17 @@ class TestMiniprogramRarityMirror(unittest.TestCase):
         self.assertEqual(ui["order"], core["order"])
         self.assertEqual(ui["RARITY_COLOR"], core["RARITY_COLOR"])
         self.assertEqual(ui["RARITY_LABEL"], core["RARITY_LABEL"])
-        self.assertEqual(len(core["order"]), 27, "core.js RARITY_ORDER 应为 27 项（新增稀有度须同步三处）")
+        self.assertEqual(len(core["order"]), 28, "core.js RARITY_ORDER 应为 28 项（新增稀有度须同步三处）")
+
+
+class TestHoloWeightsFrontendCoverage(unittest.TestCase):
+    """引擎闪卡权重表（HOLO_WEIGHTS）中的稀有度必须被前端 RARITY_ORDER 覆盖：
+    新增稀有度漏配展示层三表时在此拦截（交叉校验，不依赖钉死计数）。"""
+
+    def test_holo_weights_keys_subset_of_rarity_order(self):
+        core = _rarity_tables(ROOT / "static" / "core.js")
+        missing = set(config.HOLO_WEIGHTS) - set(core["order"])
+        self.assertFalse(missing, f"HOLO_WEIGHTS 含前端 RARITY_ORDER 未收录的稀有度: {sorted(missing)}")
 
 
 def _js_rarity_palette() -> dict:

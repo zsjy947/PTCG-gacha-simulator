@@ -157,12 +157,12 @@
 .gcard.flipped.rc-AR .gface.front, .gcard.flipped.rc-SSR .gface.front, .gcard.flipped.rc-CHR .gface.front, .gcard.flipped.rc-CSR .gface.front { box-shadow: 0 0 26rpx rgba(126, 232, 250, .85); }
 .gcard.flipped.rc-SR .gface.front { box-shadow: 0 0 28rpx rgba(255, 126, 219, .85); }
 .gcard.flipped.rc-SAR .gface.front, .gcard.flipped.rc-HR .gface.front { box-shadow: 0 0 30rpx rgba(178, 141, 255, .9); }
-.gcard.flipped.rc-UR .gface.front, .gcard.flipped.rc-FUR .gface.front, .gcard.flipped.rc-RGB .gface.front { box-shadow: 0 0 32rpx rgba(255, 200, 46, .95); }
+.gcard.flipped.rc-UR .gface.front, .gcard.flipped.rc-FUR .gface.front, .gcard.flipped.rc-RGB .gface.front, .gcard.flipped.rc-BWR .gface.front { box-shadow: 0 0 32rpx rgba(255, 200, 46, .95); }
 .gcard.flipped.rc-sp .gface.front { box-shadow: 0 0 26rpx rgba(255, 95, 158, .8); }
 .gcard.flipped.rc-RR .gface.front::after, .gcard.flipped.rc-AR .gface.front::after, .gcard.flipped.rc-SR .gface.front::after,
 .gcard.flipped.rc-SAR .gface.front::after, .gcard.flipped.rc-UR .gface.front::after, .gcard.flipped.rc-ACE .gface.front::after,
 .gcard.flipped.rc-HR .gface.front::after, .gcard.flipped.rc-RRR .gface.front::after, .gcard.flipped.rc-FUR .gface.front::after,
-.gcard.flipped.rc-sp .gface.front::after {
+.gcard.flipped.rc-BWR .gface.front::after, .gcard.flipped.rc-sp .gface.front::after {
   content: ""; position: absolute; inset: 0; border-radius: 14rpx; pointer-events: none;
   background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,.5) 48%, transparent 62%);
   transform: translateX(-120%); animation: shine 1s ease .1s 1 forwards;
@@ -221,7 +221,7 @@
 .gcard.flipped.rc-AR .gface.front, .gcard.flipped.rc-SSR .gface.front, .gcard.flipped.rc-CHR .gface.front, .gcard.flipped.rc-CSR .gface.front { box-shadow: 0 0 26rpx 4rpx rgba(126,232,250,.9), 0 0 70rpx 14rpx rgba(126,232,250,.45); }
 .gcard.flipped.rc-SR .gface.front { box-shadow: 0 0 26rpx 4rpx rgba(255,126,219,.92), 0 0 70rpx 14rpx rgba(255,126,219,.45); }
 .gcard.flipped.rc-SAR .gface.front, .gcard.flipped.rc-HR .gface.front { box-shadow: 0 0 28rpx 5rpx rgba(178,141,255,.95), 0 0 74rpx 16rpx rgba(178,141,255,.5); }
-.gcard.flipped.rc-UR .gface.front { box-shadow: 0 0 30rpx 5rpx rgba(255,200,46,.95), 0 0 80rpx 18rpx rgba(255,200,46,.5); }
+.gcard.flipped.rc-UR .gface.front, .gcard.flipped.rc-BWR .gface.front { box-shadow: 0 0 30rpx 5rpx rgba(255,200,46,.95), 0 0 80rpx 18rpx rgba(255,200,46,.5); }
 .gcard.flipped.rc-ACE .gface.front { box-shadow: 0 0 26rpx 4rpx rgba(143,123,255,.9), 0 0 70rpx 14rpx rgba(143,123,255,.45); }
 .gcard.flipped.rc-RRR .gface.front { box-shadow: 0 0 26rpx 4rpx rgba(255,169,77,.9), 0 0 70rpx 14rpx rgba(255,169,77,.45); }
 .gcard.flipped.rc-FUR .gface.front { box-shadow: 0 0 30rpx 5rpx rgba(255,95,158,.95), 0 0 80rpx 18rpx rgba(255,95,158,.5); }
