@@ -66,8 +66,8 @@
   "cardType": "Basic Energy",
   "yorenCode": "Y459",
   "is": [],
-  "setCodeEn": "SVE",
-  "cardIndexEn": "3",
+  "setCodeEn": "SUM",
+  "cardIndexEn": "W",
   "nameEn": "Water Energy"
  },
  {
@@ -79,7 +79,7 @@
   "cardType": "Basic Energy",
   "yorenCode": "Y461",
   "is": [],
-  "setCodeEn": "SVE",
+  "setCodeEn": "MEE",
   "cardIndexEn": "5",
   "nameEn": "Psychic Energy"
  },

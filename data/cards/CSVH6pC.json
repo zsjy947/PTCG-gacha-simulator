@@ -101,8 +101,8 @@
   "cardType": "Basic Energy",
   "yorenCode": "Y457",
   "is": [],
-  "setCodeEn": "SVE",
-  "cardIndexEn": "1",
+  "setCodeEn": "SUM",
+  "cardIndexEn": "G",
   "nameEn": "Grass Energy"
  },
  {
@@ -114,8 +114,8 @@
   "cardType": "Basic Energy",
   "yorenCode": "Y458",
   "is": [],
-  "setCodeEn": "SVE",
-  "cardIndexEn": "2",
+  "setCodeEn": "SUM",
+  "cardIndexEn": "R",
   "nameEn": "Fire Energy"
  },
  {
@@ -127,8 +127,8 @@
   "cardType": "Basic Energy",
   "yorenCode": "Y459",
   "is": [],
-  "setCodeEn": "SVE",
-  "cardIndexEn": "3",
+  "setCodeEn": "SUM",
+  "cardIndexEn": "W",
   "nameEn": "Water Energy"
  },
  {
@@ -140,8 +140,8 @@
   "cardType": "Basic Energy",
   "yorenCode": "Y460",
   "is": [],
-  "setCodeEn": "SVE",
-  "cardIndexEn": "4",
+  "setCodeEn": "SUM",
+  "cardIndexEn": "L",
   "nameEn": "Lightning Energy"
  },
  {
@@ -153,7 +153,7 @@
   "cardType": "Basic Energy",
   "yorenCode": "Y461",
   "is": [],
-  "setCodeEn": "SVE",
+  "setCodeEn": "MEE",
   "cardIndexEn": "5",
   "nameEn": "Psychic Energy"
  },
@@ -166,8 +166,8 @@
   "cardType": "Basic Energy",
   "yorenCode": "Y462",
   "is": [],
-  "setCodeEn": "SVE",
-  "cardIndexEn": "6",
+  "setCodeEn": "SUM",
+  "cardIndexEn": "F",
   "nameEn": "Fighting Energy"
  },
  {
@@ -179,8 +179,8 @@
   "cardType": "Basic Energy",
   "yorenCode": "Y463",
   "is": [],
-  "setCodeEn": "SVE",
-  "cardIndexEn": "7",
+  "setCodeEn": "SUM",
+  "cardIndexEn": "D",
   "nameEn": "Darkness Energy"
  },
  {
@@ -192,8 +192,8 @@
   "cardType": "Basic Energy",
   "yorenCode": "Y464",
   "is": [],
-  "setCodeEn": "SVE",
-  "cardIndexEn": "8",
+  "setCodeEn": "SUM",
+  "cardIndexEn": "M",
   "nameEn": "Metal Energy"
  }
 ]

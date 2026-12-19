@@ -2675,7 +2675,10 @@
   "effectId": "b2f552ef9ce2ba41a2b9923a6ef22cdb",
   "cardType": "Item",
   "yorenCode": "Y1402",
-  "is": [],
+  "is": [
+   "ACE SPEC",
+   "Ancient"
+  ],
   "setCodeEn": "TEF",
   "cardIndexEn": "141",
   "nameEn": "Awakening Drum"
@@ -2772,7 +2775,10 @@
   "effectId": "6a1c4323e28dd04461f875dfdfede7ce",
   "cardType": "Item",
   "yorenCode": "Y1409",
-  "is": [],
+  "is": [
+   "ACE SPEC",
+   "Future"
+  ],
   "setCodeEn": "TEF",
   "cardIndexEn": "158",
   "nameEn": "Reboot Pod"

@@ -2027,8 +2027,8 @@
   "cardType": "Basic Energy",
   "yorenCode": "Y460",
   "is": [],
-  "setCodeEn": "SVE",
-  "cardIndexEn": "4",
+  "setCodeEn": "SUM",
+  "cardIndexEn": "L",
   "nameEn": "Lightning Energy"
  },
  {
@@ -2040,7 +2040,7 @@
   "cardType": "Basic Energy",
   "yorenCode": "Y461",
   "is": [],
-  "setCodeEn": "SVE",
+  "setCodeEn": "MEE",
   "cardIndexEn": "5",
   "nameEn": "Psychic Energy"
  },
@@ -2053,8 +2053,8 @@
   "cardType": "Basic Energy",
   "yorenCode": "Y463",
   "is": [],
-  "setCodeEn": "SVE",
-  "cardIndexEn": "7",
+  "setCodeEn": "SUM",
+  "cardIndexEn": "D",
   "nameEn": "Darkness Energy"
  },
  {
@@ -2066,8 +2066,8 @@
   "cardType": "Basic Energy",
   "yorenCode": "Y460",
   "is": [],
-  "setCodeEn": "SVE",
-  "cardIndexEn": "4",
+  "setCodeEn": "SUM",
+  "cardIndexEn": "L",
   "nameEn": "Lightning Energy"
  },
  {
@@ -2079,7 +2079,7 @@
   "cardType": "Basic Energy",
   "yorenCode": "Y461",
   "is": [],
-  "setCodeEn": "SVE",
+  "setCodeEn": "MEE",
   "cardIndexEn": "5",
   "nameEn": "Psychic Energy"
  },
@@ -2092,8 +2092,8 @@
   "cardType": "Basic Energy",
   "yorenCode": "Y463",
   "is": [],
-  "setCodeEn": "SVE",
-  "cardIndexEn": "7",
+  "setCodeEn": "SUM",
+  "cardIndexEn": "D",
   "nameEn": "Darkness Energy"
  }
 ]

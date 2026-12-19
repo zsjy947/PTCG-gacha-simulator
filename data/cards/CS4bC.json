@@ -2691,8 +2691,8 @@
   "cardType": "Basic Energy",
   "yorenCode": "Y460",
   "is": [],
-  "setCodeEn": "SVE",
-  "cardIndexEn": "4",
+  "setCodeEn": "SUM",
+  "cardIndexEn": "L",
   "nameEn": "Lightning Energy"
  },
  {
@@ -2704,7 +2704,7 @@
   "cardType": "Basic Energy",
   "yorenCode": "Y461",
   "is": [],
-  "setCodeEn": "SVE",
+  "setCodeEn": "MEE",
   "cardIndexEn": "5",
   "nameEn": "Psychic Energy"
  }

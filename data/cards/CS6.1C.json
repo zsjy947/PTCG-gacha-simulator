@@ -66,8 +66,8 @@
   "cardType": "Basic Energy",
   "yorenCode": "Y457",
   "is": [],
-  "setCodeEn": "SVE",
-  "cardIndexEn": "1",
+  "setCodeEn": "SUM",
+  "cardIndexEn": "G",
   "nameEn": "Grass Energy"
  },
  {
@@ -79,8 +79,8 @@
   "cardType": "Basic Energy",
   "yorenCode": "Y460",
   "is": [],
-  "setCodeEn": "SVE",
-  "cardIndexEn": "4",
+  "setCodeEn": "SUM",
+  "cardIndexEn": "L",
   "nameEn": "Lightning Energy"
  },
  {
@@ -92,8 +92,8 @@
   "cardType": "Basic Energy",
   "yorenCode": "Y464",
   "is": [],
-  "setCodeEn": "SVE",
-  "cardIndexEn": "8",
+  "setCodeEn": "SUM",
+  "cardIndexEn": "M",
   "nameEn": "Metal Energy"
  },
  {

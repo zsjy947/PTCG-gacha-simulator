@@ -66,8 +66,8 @@
   "cardType": "Basic Energy",
   "yorenCode": "Y458",
   "is": [],
-  "setCodeEn": "SVE",
-  "cardIndexEn": "2",
+  "setCodeEn": "SUM",
+  "cardIndexEn": "R",
   "nameEn": "Fire Energy"
  },
  {
@@ -79,8 +79,8 @@
   "cardType": "Basic Energy",
   "yorenCode": "Y462",
   "is": [],
-  "setCodeEn": "SVE",
-  "cardIndexEn": "6",
+  "setCodeEn": "SUM",
+  "cardIndexEn": "F",
   "nameEn": "Fighting Energy"
  },
  {
@@ -92,8 +92,8 @@
   "cardType": "Basic Energy",
   "yorenCode": "Y463",
   "is": [],
-  "setCodeEn": "SVE",
-  "cardIndexEn": "7",
+  "setCodeEn": "SUM",
+  "cardIndexEn": "D",
   "nameEn": "Darkness Energy"
  },
  {
